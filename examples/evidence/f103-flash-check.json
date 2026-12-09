@@ -1,0 +1,12 @@
+{
+  "date_local": "2026-12-10",
+  "rom_protocol": "2.2",
+  "device_id": "0x414",
+  "flash_capacity_register": "0x1FFFF7E0",
+  "flash_capacity_register_value": "0x0100",
+  "flash_read_start": "0x08000000",
+  "flash_read_bytes_each": 262144,
+  "before_and_after_sha256_match": true,
+  "reader": "STM32CubeProgrammer CLI 2.20.0",
+  "public_evidence": "The capture concerns the RAM firmware. The board owner's private flash dump is kept outside this project."
+}

@@ -1,0 +1,16 @@
+{
+  "origin": "bench",
+  "scope": "ADC1_IN17 VREFINT, UART output, device-clock cadence",
+  "device_id": "0x414",
+  "firmware_sha256": "193e82bbefb0f3501651f6080b9eee21aaf3d878a596446f4f8d8b6b67705700",
+  "verified_sram_bytes": 1016,
+  "capture_sha256": "94295b475ff4cdec631d78403a007077145119b3d1605919eb90ff8d060b1cd8",
+  "samples": 120,
+  "frame_gaps": 0,
+  "device_clock_rate_hz": 99.99991596645718,
+  "frame_period_us_min": 9999,
+  "frame_period_us_max": 10001,
+  "code_min": 1486,
+  "code_max": 1489,
+  "code_mean": 1487.6916666666666
+}
