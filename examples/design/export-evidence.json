@@ -1,0 +1,15 @@
+{
+  "provenance": "authored and exported using real JLCEDA Pro CLI",
+  "cli_version": "4.1.117.3627a1cf",
+  "edition": "mainland",
+  "session_kind": "isolated headless editor",
+  "mode": "ONLINE",
+  "optional_owner_fields_omitted_in_public_project": 3,
+  "netlist_matches_independent_cli_export": true,
+  "native_project_source_validation": {"errors": 0, "warnings": {"COMPANION_MISSING": 4}},
+  "files": {
+    "front-end.enet": "f3fa327924ec37c1e97aa150b8421807c3342f8fbdd9dd0eed889e8ef0319a9e",
+    "front-end.epro2": "1c0c65998f2c8986f052d751d15faec0401cc2be7424397755a57cc55104b733",
+    "front-end.png": "a2e1995b892e70e8fd62f90056fcef0feb9fb5811c20813ab110f22833d36d54"
+  }
+}

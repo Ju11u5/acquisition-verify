@@ -1,10 +1,4 @@
-*.py text eol=lf
-*.js text eol=lf
-*.c text eol=lf
-*.h text eol=lf
-*.json text eol=lf
-*.csv text eol=lf
-*.enet text eol=lf
-*.sp text eol=lf
-*.md text eol=lf
+* text=auto eol=lf
+*.enet -text
 *.epro2 binary
+*.png binary
