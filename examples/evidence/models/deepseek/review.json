@@ -1,0 +1,16 @@
+{
+  "stm_baseline_verdict": "fail",
+  "stm_candidate_verdict": "pass",
+  "stm_baseline_max_mv": 149.84375,
+  "stm_candidate_max_mv": 4.018555,
+  "stm_baseline_min_hz": 100.0,
+  "stm_candidate_min_hz": 100.0,
+  "rp_finding_codes": [
+    "ERROR_LIMIT_EXCEEDED",
+    "CHECK_CHANNEL_MAPPING",
+    "FRAME_LOSS",
+    "SAMPLE_COUNTER_GAP"
+  ],
+  "ads_verdict": "pass",
+  "ads_origin": "analytic-model"
+}

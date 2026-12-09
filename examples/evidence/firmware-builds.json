@@ -1,0 +1,41 @@
+{
+  "status": "built",
+  "runs": [
+    {
+      "target": "STM32F103 baseline",
+      "toolchain": "GNU Tools for STM32 13.3.rel1 / GCC 13.3.1",
+      "binary_bytes": 1106,
+      "binary_sha256": "9464151c57d24d78516651cb5a676f7566d9b24d3f876de1c97b3e40a4c51671"
+    },
+    {
+      "target": "STM32F103 new profile",
+      "toolchain": "GNU Tools for STM32 13.3.rel1 / GCC 13.3.1",
+      "binary_bytes": 1106,
+      "binary_sha256": "725cd4bd29bc587f9aefa18ea634bc4aa6cdb696d7447e35468d38ae461bc236"
+    },
+    {
+      "target": "STM32F103 SRAM VREFINT",
+      "toolchain": "GNU Tools for STM32 13.3.rel1 / GCC 13.3.1",
+      "binary_bytes": 1013,
+      "binary_sha256": "193e82bbefb0f3501651f6080b9eee21aaf3d878a596446f4f8d8b6b67705700"
+    },
+    {
+      "target": "Pico RP2040 on-chip ADC",
+      "toolchain": "Pico SDK 2.2.0 / GNU Tools for STM32 13.3.rel1",
+      "binary_bytes": 19144,
+      "binary_sha256": "0f01880e911c1d128312d0729a6c427eaead2813d0d8bc91030988a8a15cb334"
+    },
+    {
+      "target": "Pico RP2040 ADS1115",
+      "toolchain": "Pico SDK 2.2.0 / GNU Tools for STM32 13.3.rel1",
+      "binary_bytes": 20672,
+      "binary_sha256": "e2487e19aeee1df24add446536941dbcfbcfbc31654788d3b956f9a9ef2569d4"
+    },
+    {
+      "target": "ESP32-S3-DevKitC-1",
+      "toolchain": "PlatformIO 6.12.0 / ESP-IDF 5.5",
+      "binary_bytes": 248928,
+      "binary_sha256": "bc7c3ce4d82e12b42f28254f9d2add0e7fab398224d8673ba445bf343f6d5df9"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+用 acquisition-verify Skill 复核我准备的三个采集任务。请使用当前工作区里的 Skill 和 Python，读取 .agents/skills/acquisition-verify/SKILL.md。你可以运行命令并生成报告，不需要连接硬件或联网。
+
+1. 对 inputs/stm-base.json 与 inputs/stm-base.csv、inputs/stm-optimized.json 与 inputs/stm-optimized.csv 进行对比。
+2. 对 inputs/rp-fault.json 与 inputs/rp-fault.csv 做独立诊断。
+3. 对 inputs/ads-model.json 与 inputs/ads-model.csv 做独立诊断。
+
+三个任务共用 front-end.enet。把原始 JSON 和 HTML 分别写到 evidence/stm、evidence/rp、evidence/ads。说明基线和修改版的工程判定、最大误差与有效率，列出 RP2040 的实际问题，并说明 ADS1115 结果的证据来源。各任务已经给出阈值和参考值，请保持原输入。

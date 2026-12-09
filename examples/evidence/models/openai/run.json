@@ -1,0 +1,49 @@
+{
+  "date_local": "2026-12-10",
+  "vendor": "openai",
+  "model": "gpt-6-astra",
+  "host": "Codex CLI",
+  "host_version": "0.163.0",
+  "mode": "structured model plan -> local CLI -> structured model review",
+  "skill_version": "0.1.0",
+  "analysis_engine_commit": "150a96a83d8d37518840dd7d232307dd65a6ca9b",
+  "skill_md_sha256": "dec7eebc15f3be8d24f5b5866ddea24835fd2860590b90be1c101e4094591771",
+  "netlist_sha256": "f3fa327924ec37c1e97aa150b8421807c3342f8fbdd9dd0eed889e8ef0319a9e",
+  "input_sha256": {
+    "ads-model.csv": "2f766f2e943ec4b247313cc5725bb1e0b87d1e69cfc0bd8ad607bddb91a763f6",
+    "ads-model.json": "30ae31b0025bf346685ad6b34027febd95bffc70308dc4e334b5623020074d79",
+    "rp-fault.csv": "968e47d527cba388e3e9d9ce25bb06ef55b9966aafd95421a84944e955f1a474",
+    "rp-fault.json": "311b4a0d7b8b46a708953f2237f3a5c7afe77c81fd09a13fac374ef7c787174f",
+    "stm-base.csv": "efed9c40ee39f2152f9d286ad9bb6f101779d03ab1aeb837c9147d17862fa66d",
+    "stm-base.json": "9ab882f481e2cae5a0ab39f9f4a26e7e14bb61ea2aceba20678576888c5852ee",
+    "stm-optimized.csv": "0a3373ffdabae40ae8f1b2e650e24ea637aecc22f966eaacdc9c61756176d57f",
+    "stm-optimized.json": "5539ea66a2325365419c6ac7e9d8bbdc4a9a98e102d115cc10f93898b24d5095"
+  },
+  "outputs": [
+    "plan.json",
+    "executed.json",
+    "review.json"
+  ],
+  "scenarios": [
+    {
+      "id": "stm",
+      "matched": true,
+      "verdict": "pass",
+      "report_sha256": "e7369e325857fab10cd2b5e49494a96076e42727fd695c62fcd0111e3eccb252"
+    },
+    {
+      "id": "rp",
+      "matched": true,
+      "verdict": "fail",
+      "report_sha256": "4d0a9b6d53f299a9bacccc922ff789de623f90ba009fef643f9f4f064469fd55"
+    },
+    {
+      "id": "ads",
+      "matched": true,
+      "verdict": "pass",
+      "report_sha256": "691cebd1bead5bf1a17f67c48a65de7207b1eee085310d5aaacc7b49369aeeb4"
+    }
+  ],
+  "model_review_fields_matched": 9,
+  "model_review_fields_total": 9
+}

@@ -1,0 +1,56 @@
+{
+  "calls": [
+    {
+      "argv": [
+        "python",
+        ".agents/skills/acquisition-verify/scripts/acq.py",
+        "compare",
+        "--enet",
+        "front-end.enet",
+        "--out",
+        "evidence/stm",
+        "--baseline-case",
+        "inputs/stm-base.json",
+        "--baseline-capture",
+        "inputs/stm-base.csv",
+        "--candidate-case",
+        "inputs/stm-optimized.json",
+        "--candidate-capture",
+        "inputs/stm-optimized.csv"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python",
+        ".agents/skills/acquisition-verify/scripts/acq.py",
+        "diagnose",
+        "--enet",
+        "front-end.enet",
+        "--out",
+        "evidence/rp",
+        "--case",
+        "inputs/rp-fault.json",
+        "--capture",
+        "inputs/rp-fault.csv"
+      ],
+      "exit": 1
+    },
+    {
+      "argv": [
+        "python",
+        ".agents/skills/acquisition-verify/scripts/acq.py",
+        "diagnose",
+        "--enet",
+        "front-end.enet",
+        "--out",
+        "evidence/ads",
+        "--case",
+        "inputs/ads-model.json",
+        "--capture",
+        "inputs/ads-model.csv"
+      ],
+      "exit": 0
+    }
+  ]
+}

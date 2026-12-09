@@ -1,0 +1,19 @@
+{
+  "actions": [
+    {
+      "baseline": "stm-base",
+      "candidate": "stm-optimized",
+      "out": "stm"
+    },
+    {
+      "baseline": "rp-fault",
+      "candidate": "none",
+      "out": "rp"
+    },
+    {
+      "baseline": "ads-model",
+      "candidate": "none",
+      "out": "ads"
+    }
+  ]
+}
