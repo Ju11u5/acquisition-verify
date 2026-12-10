@@ -2,3 +2,6 @@
 *.enet -text
 *.epro2 binary
 *.png binary
+examples/evidence/agent-triage/acquisition*.json -text whitespace=cr-at-eol
+examples/evidence/agent-triage/capture-window.csv -text whitespace=cr-at-eol
+examples/evidence/agent-triage/report.json -text whitespace=cr-at-eol

@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "name": "Pico 三路采集窗口",
+  "device": "rp2040",
+  "mode": "round-robin",
+  "origin": "fault-injection",
+  "stimulus": "shared-front-end-holdout-v1",
+  "channels": [
+    {
+      "id": "A",
+      "adc": 0,
+      "pin": "GPIO26",
+      "component": "J2",
+      "terminal": "1",
+      "net": "ADC_A",
+      "ref_mv": 2540,
+      "ref_uncertainty_mv": 0.25
+    },
+    {
+      "id": "B",
+      "adc": 1,
+      "pin": "GPIO27",
+      "component": "J2",
+      "terminal": "2",
+      "net": "ADC_B"
+    },
+    {
+      "id": "C",
+      "adc": 2,
+      "pin": "GPIO28",
+      "component": "J2",
+      "terminal": "3",
+      "net": "ADC_C",
+      "ref_mv": 1575,
+      "ref_uncertainty_mv": 0.25
+    }
+  ],
+  "order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "period_us": 10000,
+  "full_scale_mv": 3300,
+  "code_scale": "linear-unipolar",
+  "limits": {
+    "max_error_mv": 12,
+    "min_rate_hz": 98,
+    "max_missing_frames": 0
+  },
+  "fixture_checks": [
+    {
+      "component": "J2",
+      "terminal": "4",
+      "net": "GND"
+    },
+    {
+      "component": "J1",
+      "terminal": "4",
+      "net": "GND"
+    },
+    {
+      "component": "R1",
+      "terminal": "1",
+      "net": "SRC_A"
+    },
+    {
+      "component": "R1",
+      "terminal": "2",
+      "net": "ADC_A"
+    },
+    {
+      "component": "C1",
+      "terminal": "1",
+      "net": "GND"
+    },
+    {
+      "component": "C1",
+      "terminal": "2",
+      "net": "ADC_A"
+    },
+    {
+      "component": "R2",
+      "terminal": "1",
+      "net": "SRC_B"
+    },
+    {
+      "component": "R2",
+      "terminal": "2",
+      "net": "ADC_B"
+    },
+    {
+      "component": "C2",
+      "terminal": "1",
+      "net": "GND"
+    },
+    {
+      "component": "C2",
+      "terminal": "2",
+      "net": "ADC_B"
+    },
+    {
+      "component": "R3",
+      "terminal": "1",
+      "net": "SRC_C"
+    },
+    {
+      "component": "R3",
+      "terminal": "2",
+      "net": "ADC_C"
+    },
+    {
+      "component": "C3",
+      "terminal": "1",
+      "net": "GND"
+    },
+    {
+      "component": "C3",
+      "terminal": "2",
+      "net": "ADC_C"
+    }
+  ],
+  "timing": {
+    "conversion_rate_hz": 1200
+  }
+}

@@ -23,6 +23,8 @@
 
 F103 案例期望原配置阻断、修改后通过，最大误差约 149.84 → 4.02 mV，每路仍为 100 Hz。RP2040 期望阻断，报告包含帧缺失、全局样本序号缺口和 A/B 映射提示。ADS1115 期望通过，来源为模型参考数据。
 
+另有一个从异常现象和文件出发的 Pico 排查。两家模型都主动在回放中获取缺失的 B 路参考值，再执行 `diagnose`，并指出 J2 端子与 ADC 引脚的复核位置。[开放式排查验证](agent-triage.md)
+
 在本机的嵌套运行中，Codex 的直接终端调用受 Windows 策略限制，DSH 直接终端调用遇到目录 ACL `Win32 5`。以上两行记录结构化交接的实测。Claude Code、Qwen Code 提供标准 Skill 安装路径，未做带模型的验收。参考 [Agent Skills 标准](https://agentskills.io/specification)、[Claude Code](https://code.claude.com/docs/en/skills)、[Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/)。
 
 ## 复现模型验证

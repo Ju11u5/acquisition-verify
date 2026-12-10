@@ -1,0 +1,254 @@
+{
+  "case": "Pico 三路采集窗口",
+  "device": "rp2040",
+  "mode": "round-robin",
+  "origin": "fault-injection",
+  "verdict": "fail",
+  "design": {
+    "status": "pass",
+    "sha256": "f3fa327924ec37c1e97aa150b8421807c3342f8fbdd9dd0eed889e8ef0319a9e",
+    "checks": [
+      {
+        "component": "J2",
+        "terminal": "1",
+        "expected": "ADC_A",
+        "actual": "ADC_A",
+        "status": "pass"
+      },
+      {
+        "component": "J2",
+        "terminal": "2",
+        "expected": "ADC_B",
+        "actual": "ADC_B",
+        "status": "pass"
+      },
+      {
+        "component": "J2",
+        "terminal": "3",
+        "expected": "ADC_C",
+        "actual": "ADC_C",
+        "status": "pass"
+      },
+      {
+        "component": "J2",
+        "terminal": "4",
+        "expected": "GND",
+        "actual": "GND",
+        "status": "pass"
+      },
+      {
+        "component": "J1",
+        "terminal": "4",
+        "expected": "GND",
+        "actual": "GND",
+        "status": "pass"
+      },
+      {
+        "component": "R1",
+        "terminal": "1",
+        "expected": "SRC_A",
+        "actual": "SRC_A",
+        "status": "pass"
+      },
+      {
+        "component": "R1",
+        "terminal": "2",
+        "expected": "ADC_A",
+        "actual": "ADC_A",
+        "status": "pass"
+      },
+      {
+        "component": "C1",
+        "terminal": "1",
+        "expected": "GND",
+        "actual": "GND",
+        "status": "pass"
+      },
+      {
+        "component": "C1",
+        "terminal": "2",
+        "expected": "ADC_A",
+        "actual": "ADC_A",
+        "status": "pass"
+      },
+      {
+        "component": "R2",
+        "terminal": "1",
+        "expected": "SRC_B",
+        "actual": "SRC_B",
+        "status": "pass"
+      },
+      {
+        "component": "R2",
+        "terminal": "2",
+        "expected": "ADC_B",
+        "actual": "ADC_B",
+        "status": "pass"
+      },
+      {
+        "component": "C2",
+        "terminal": "1",
+        "expected": "GND",
+        "actual": "GND",
+        "status": "pass"
+      },
+      {
+        "component": "C2",
+        "terminal": "2",
+        "expected": "ADC_B",
+        "actual": "ADC_B",
+        "status": "pass"
+      },
+      {
+        "component": "R3",
+        "terminal": "1",
+        "expected": "SRC_C",
+        "actual": "SRC_C",
+        "status": "pass"
+      },
+      {
+        "component": "R3",
+        "terminal": "2",
+        "expected": "ADC_C",
+        "actual": "ADC_C",
+        "status": "pass"
+      },
+      {
+        "component": "C3",
+        "terminal": "1",
+        "expected": "GND",
+        "actual": "GND",
+        "status": "pass"
+      },
+      {
+        "component": "C3",
+        "terminal": "2",
+        "expected": "ADC_C",
+        "actual": "ADC_C",
+        "status": "pass"
+      }
+    ]
+  },
+  "capture": {
+    "origin": "fault-injection",
+    "capture_sha256": "968e47d527cba388e3e9d9ce25bb06ef55b9966aafd95421a84944e955f1a474",
+    "stimulus": "shared-front-end-holdout-v1"
+  },
+  "timing": {
+    "observed_frames": 71,
+    "missing_frames": 1,
+    "incomplete_frames": 0,
+    "order_fault_frames": 0,
+    "missing_samples_by_counter": 3,
+    "counter_gap_examples": [
+      {
+        "after_sample": 50,
+        "count": 3
+      }
+    ],
+    "frame_fault_examples": []
+  },
+  "measurements": {
+    "channels": {
+      "A": {
+        "samples": 71,
+        "reference_mv": 2540.0,
+        "reference_uncertainty_mv": 0.25,
+        "median_mv": 339.990234,
+        "median_bias_mv": -2200.009766,
+        "max_abs_error_mv": 2200.009766,
+        "p95_abs_error_mv": 2200.009766,
+        "rate_hz": 98.591549,
+        "p95_period_error_us": 0,
+        "error_status": "fail",
+        "rate_status": "pass"
+      },
+      "B": {
+        "samples": 71,
+        "reference_mv": 340.0,
+        "reference_uncertainty_mv": 0.25,
+        "median_mv": 2540.258789,
+        "median_bias_mv": 2200.258789,
+        "max_abs_error_mv": 2200.258789,
+        "p95_abs_error_mv": 2200.258789,
+        "rate_hz": 98.591549,
+        "p95_period_error_us": 0,
+        "error_status": "fail",
+        "rate_status": "pass"
+      },
+      "C": {
+        "samples": 71,
+        "reference_mv": 1575.0,
+        "reference_uncertainty_mv": 0.25,
+        "median_mv": 1575.073242,
+        "median_bias_mv": 0.073242,
+        "max_abs_error_mv": 0.073242,
+        "p95_abs_error_mv": 0.073242,
+        "rate_hz": 98.591549,
+        "p95_period_error_us": 0,
+        "error_status": "pass",
+        "rate_status": "pass"
+      }
+    },
+    "observed_transitions": [
+      {
+        "previous": "A",
+        "channel": "B",
+        "samples": 71,
+        "median_error_mv": 2200.258789
+      },
+      {
+        "previous": "B",
+        "channel": "C",
+        "samples": 71,
+        "median_error_mv": 0.073242
+      },
+      {
+        "previous": "C",
+        "channel": "A",
+        "samples": 69,
+        "median_error_mv": -2200.009766
+      }
+    ]
+  },
+  "findings": [
+    {
+      "code": "ERROR_LIMIT_EXCEEDED",
+      "severity": "fail",
+      "channel": "A"
+    },
+    {
+      "code": "CHECK_CHANNEL_MAPPING",
+      "severity": "hint",
+      "channel": "A",
+      "matches_reference_of": "B"
+    },
+    {
+      "code": "ERROR_LIMIT_EXCEEDED",
+      "severity": "fail",
+      "channel": "B"
+    },
+    {
+      "code": "CHECK_CHANNEL_MAPPING",
+      "severity": "hint",
+      "channel": "B",
+      "matches_reference_of": "A"
+    },
+    {
+      "code": "FRAME_LOSS",
+      "severity": "fail",
+      "count": 1
+    },
+    {
+      "code": "SAMPLE_COUNTER_GAP",
+      "severity": "fail",
+      "count": 3
+    }
+  ],
+  "limits": {
+    "max_error_mv": 12.0,
+    "min_rate_hz": 98.0,
+    "max_missing_frames": 0
+  },
+  "skill_version": "0.1.0"
+}

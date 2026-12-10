@@ -58,7 +58,10 @@ python acquisition-verify/scripts/acq.py diagnose --case reports/inputs/rp-fault
 
 [台架复验方法](docs/bench.md) 包含引脚、固件构建、串口采集命令、可重复的刺激和验收条件。[数据契约](acquisition-verify/references/inputs.md) 说明所有输入字段。[优化说明](acquisition-verify/references/planning.md) 说明求解约束、复验和证据边界。
 
-[项目演示视频和下载](https://github.com/Ju11u5/acquisition-verify/releases/tag/v0.1.0) 展示实际运行、异常回放及实板采集记录。
+## 演示和运行记录
+
+- [双模型排查演示](https://github.com/Ju11u5/acquisition-verify/releases/download/v0.1.0/Acquisition-Verify-v0.1.0-agent-triage.webm) 从 Pico 采样异常出发，回放 OpenAI 和 DeepSeek 如何发现缺失参考值、选择检查、指出复核引脚。[原始运行记录与复现命令](docs/agent-triage.md)
+- [项目演示视频和下载](https://github.com/Ju11u5/acquisition-verify/releases/tag/v0.1.0) 包含七个用例、F103 模型前后复验及 STM32 实板内部参考采集记录。
 
 ## 当前验证范围
 
