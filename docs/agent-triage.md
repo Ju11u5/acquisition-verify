@@ -28,4 +28,6 @@ python evals/triage.py --host deepseek --out proof-triage-deepseek
 
 每次输出包含输入、模型轮次和 `run.json`。通过时还会保存实际 `report.json` 与 `report.html`。两家使用同样的用户问题、文件内容和判据。回放夹具在模型请求缺失数据后提供预置参考读数，本例用于检验模型的排查过程。
 
-[演示视频](https://github.com/Ju11u5/acquisition-verify/releases/download/v0.1.0/Acquisition-Verify-v0.1.0-agent-triage.webm) · [双模型回归记录](compatibility.md)
+配音版按四个画面阶段分句，字幕直接烧录在画面底部。旁白采用 RVC 音色。[Maobailing 模型来源](https://huggingface.co/maotianchen/maobailing_rvc)
+
+[配音与硬字幕版 MP4](https://github.com/Ju11u5/acquisition-verify/releases/download/v0.1.0/Acquisition-Verify-v0.1.0-agent-triage-cn.mp4) · [双模型回归记录](compatibility.md)
