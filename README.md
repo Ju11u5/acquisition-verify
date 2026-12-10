@@ -6,6 +6,11 @@
 
 本作品为 AI Agent 赛道的 Skill，项目在 2026-12-09 新建。参赛立项目标及分解见 [验收表](docs/acceptance.md)。所有测试材料均为本项目新建。
 
+## 下载
+
+- [完整体验包 ZIP](https://github.com/Ju11u5/acquisition-verify/releases/download/v0.1.0/Acquisition-Verify-v0.1.0-quickstart.zip) 包含 Skill、嘉立创工程、源码、可运行样例和离线报告。解压后从 `开始使用.md` 或 `reports/index.html` 进入。
+- [Skill 安装包 ZIP](https://github.com/Ju11u5/acquisition-verify/releases/download/v0.1.0/Acquisition-Verify-v0.1.0-skill.zip) 用于把 Skill 安装到自己的 Agent 项目中。
+
 ## 快速复现
 
 安装 Python 3.10+，在仓库根目录运行：
@@ -45,7 +50,7 @@ python acquisition-verify/scripts/acq.py diagnose --case reports/inputs/rp-fault
 | Claude Code | `.claude/skills/acquisition-verify/` |
 | Qwen Code | `.qwen/skills/acquisition-verify/` |
 
-提示词示例：“用 acquisition-verify 检查这个嘉立创网表和采样 CSV，找出哪一路不达标，保留运行报告。”开放标准见 [Agent Skills](https://agentskills.io/specification)。本地 Python CLI 可以单独运行。模型或宿主的实际兼容结果见 [兼容记录](docs/compatibility.md)。
+把嘉立创网表、ADC 配置和采样 CSV 交给 Agent。可以问「这块 Pico 的读数像是串路，还有几个点跳变。用 acquisition-verify 判断我该先查接线、采样周期还是量程，指出还需要哪些测量数据。」Skill 指引模型核对证据、选择检查并解读报告。Python 计算指标并保留可复算的结果。[Agent Skills 标准](https://agentskills.io/specification) · [模型验证记录](docs/compatibility.md)
 
 ## 工程和固件
 
